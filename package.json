@@ -6,6 +6,6 @@
   "type": "module",
   "scripts": {
     "docs:dev": "doxen dev",
-    "docs:build": "doxen build"
+    "docs:build": "doxen build && node -e \"require('node:fs').appendFileSync('.docs-dist/style.css', '\\n#assistant-toggle, #assistant-panel { display: none !important; }\\n')\""
   }
 }
