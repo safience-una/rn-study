@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@unana_dev/doxen": "^0.5.1"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "doxen dev",
+    "docs:build": "doxen build"
+  }
+}
